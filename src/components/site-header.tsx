@@ -7,6 +7,7 @@ import { profile } from "@/content/profile";
 
 const links = [
   { href: "/#work", label: "Work" },
+  { href: "/#freelance", label: "Freelance" },
   { href: "/#experience", label: "Experience" },
   { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },

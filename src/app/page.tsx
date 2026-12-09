@@ -3,7 +3,7 @@ import { ContactForm } from "@/components/contact-form";
 import { CopyEmail } from "@/components/copy-email";
 import { ProjectEntry } from "@/components/project-entry";
 import { Section } from "@/components/section";
-import { about, certifications, education, experience, languages, profile, skills } from "@/content/profile";
+import { about, certifications, education, experience, freelance, languages, profile, skills } from "@/content/profile";
 import { projects } from "@/content/projects";
 import { asset } from "@/lib/site";
 
@@ -35,6 +35,33 @@ export default function HomePage() {
         <div className="divide-y divide-rule">
           {projects.map((project) => <ProjectEntry key={project.slug} project={project} />)}
         </div>
+      </Section>
+
+      <Section id="freelance" title="Freelance">
+        <p className="max-w-2xl font-display text-2xl leading-snug">{freelance.intro}</p>
+        <ul className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2">
+          {freelance.services.map(({ title, text }) => (
+            <li key={title} className="border-t border-ink pt-4">
+              <h3 className="text-2xl">{title}</h3>
+              <p className="mt-2 text-muted">{text}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-12 max-w-2xl">{freelance.fit}</p>
+        <h3 className="mt-12 text-3xl">How a project works</h3>
+        <ol className="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+          {freelance.steps.map(({ title, text }, index) => (
+            <li key={title} className="flex gap-4">
+              <span aria-hidden="true" className="font-display text-3xl text-accent italic">{index + 1}</span>
+              <div>
+                <h4 className="font-medium">{title}</h4>
+                <p className="text-muted">{text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-10 max-w-2xl text-muted">{freelance.timezone}</p>
+        <Link href="/#contact" className="button button-primary mt-6">Discuss a project</Link>
       </Section>
 
       <Section id="experience" title="Experience">
@@ -88,7 +115,7 @@ export default function HomePage() {
         <div className="container-page grid gap-12 lg:grid-cols-2">
           <div>
             <h2 id="contact-title" className="text-5xl sm:text-7xl">Let’s <em>talk.</em></h2>
-            <p className="mt-6 max-w-md text-lg text-ivory/80">Hiring for a junior front-end role or an internship? Send me a message.</p>
+            <p className="mt-6 max-w-md text-lg text-ivory/80">Hiring for a junior front-end role, or have a project in mind? Send me a message.</p>
             <p className="mt-10 font-display text-2xl break-all">{profile.email}</p>
             <div className="mt-5 flex flex-wrap gap-3 [&_.button]:border-ivory [&_.button:hover]:bg-ivory [&_.button:hover]:text-wine [&_[role=status]]:text-ivory/80">
               <CopyEmail email={profile.email} />

@@ -8,7 +8,7 @@ Next.js (App Router), React, TypeScript, Tailwind CSS, Vitest, ESLint, GitHub Ac
 
 ## Features
 
-- Home page and a page for each project
+- Home page, a freelance services section and a page for each project
 - Light and dark themes, following the system setting by default
 - Mobile navigation and keyboard-friendly controls
 - Résumé download and copy-email button

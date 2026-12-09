@@ -2,7 +2,7 @@ export const profile = {
   name: "Mahsa Nasiri",
   title: "Junior Front-End Developer",
   location: "Iran",
-  availability: "Open to remote junior front-end roles and internships",
+  availability: "Open to remote junior roles, internships and freelance projects",
   email: "mahsanasiry0@gmail.com",
   github: "https://github.com/mahsanasiry",
   linkedin: "https://www.linkedin.com/in/mahsa-nasiry2009/",
@@ -17,6 +17,24 @@ export const profile = {
  * The key is designed to be public. While it is empty, the form opens the visitor's email app instead.
  */
 export const web3formsKey = "";
+
+export const freelance = {
+  intro: "Besides full-time junior roles, I take on freelance front-end projects. I work remotely and communicate in English.",
+  services: [
+    { title: "Responsive websites", text: "Landing pages and small business sites built with HTML, CSS, Tailwind CSS and Next.js, from your design or Figma file." },
+    { title: "React and Next.js apps", text: "Interfaces built from reusable, typed components with TypeScript, forms and validation." },
+    { title: "Connecting to data", text: "REST APIs, Supabase authentication and databases, and data fetching and caching with TanStack Query." },
+    { title: "Tests and automation", text: "Unit and end-to-end tests with Vitest and Playwright, plus checks that run on every push with GitHub Actions." },
+  ],
+  fit: "Best suited to small and medium front-end projects: websites, dashboards, forms and connecting an interface to an existing API. I focus on the front end and use Supabase for simple backends.",
+  steps: [
+    { title: "Talk", text: "You describe the goal. I ask questions and confirm the scope in writing." },
+    { title: "Build", text: "I work in small steps through Git and pull requests, so you can follow every change." },
+    { title: "Review", text: "You try a working version early and tell me what to adjust." },
+    { title: "Hand over", text: "You receive the code in your own repository, deployed, with short setup notes." },
+  ],
+  timezone: "Based in Iran (UTC+3:30). I work remotely and communicate in English by email or in your preferred tool.",
+};
 
 export const about = [
   "I start from what someone needs to get done on a screen, then build it from small components that can be reused and tested.",
