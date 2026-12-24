@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ScreenshotFrame } from "@/components/screenshot-frame";
-import type { Project } from "@/content/projects";
+import { coldStartNote, type Project } from "@/content/projects";
 import { availableScreenshots } from "@/lib/screenshots";
 import { asset } from "@/lib/site";
 
@@ -24,6 +24,7 @@ export function ProjectEntry({ project }: { project: Project }) {
         <a href={project.demo} className="link">Live demo</a>
         <a href={project.repository} className="link">Code</a>
       </div>
+      {project.coldStart && <p className="mt-3 text-sm text-muted">{coldStartNote}</p>}
     </article>
   );
 }

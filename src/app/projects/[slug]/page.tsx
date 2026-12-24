@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ScreenshotFrame } from "@/components/screenshot-frame";
-import { projects } from "@/content/projects";
+import { coldStartNote, projects } from "@/content/projects";
 import { availableScreenshots } from "@/lib/screenshots";
 import { asset, siteUrl } from "@/lib/site";
 
@@ -51,6 +51,7 @@ export default async function ProjectPage({ params }: Props) {
           <p><a href={project.repository} className="link">Source code</a></p>
           <p><a href={project.demo} className="link">Live demo</a></p>
           {project.demoNote && <p className="mt-2">{project.demoNote}</p>}
+          {project.coldStart && <p className="mt-2">{coldStartNote}</p>}
           <p className="mt-4">{project.stack.join(" · ")}</p>
         </div>
       </div>

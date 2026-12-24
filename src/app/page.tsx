@@ -68,6 +68,7 @@ export default function HomePage() {
         <p className="eyebrow">{experience.period}</p>
         <h3 className="mt-3 text-3xl">{experience.role}</h3>
         <p className="mt-1">{experience.organisation}</p>
+        <p className="mt-1 text-muted">{experience.volunteerNote}</p>
         <p className="mt-4 max-w-prose text-muted">{experience.context}</p>
         <h4 className="mt-8 font-medium">My contribution</h4>
         <ul className="mt-3 max-w-prose divide-y divide-rule border-y border-rule">
@@ -77,6 +78,7 @@ export default function HomePage() {
         <div className="mt-6 flex flex-wrap gap-7">
           <a href={experience.pullRequests} className="link">My pull requests</a>
           <a href={experience.repository} className="link">Team repository</a>
+          <a href={experience.liveApp} className="link">Live app</a>
         </div>
       </Section>
 

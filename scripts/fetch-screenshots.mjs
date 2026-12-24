@@ -7,6 +7,9 @@ const projects = {
   sourceledger: "https://sourceledger.mahsanasiry0.workers.dev/",
   skillswap: "https://mahsanasiry.github.io/skillswap/",
   jobtrail: "https://mahsanasiry.github.io/jobtrail/",
+  // Free Render instances sleep, so a capture could show a loading page: README images only, or no image.
+  trustlens: null,
+  studybridge: null,
 };
 
 async function download(url) {
@@ -61,7 +64,11 @@ for (const [name, demo] of Object.entries(projects)) {
     } catch (error) {
       console.warn(`${name}: could not read repository images (${error.message})`);
     }
-    if (count === 0) await fromDemo(demo, folder);
+    if (count === 0 && demo) await fromDemo(demo, folder);
+    if (count === 0 && !demo) {
+      console.log(`NOTE    ${name}: the README shows no screenshots, so the page has no image`);
+      continue;
+    }
     console.log(`OK      ${name}: ${count ? `${count} from the repository` : "captured from the live demo"}`);
   } catch (error) {
     process.exitCode = 1;
